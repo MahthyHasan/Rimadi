@@ -8,7 +8,7 @@ export const signUp = async(req, res) => {
 
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(email)) {
-            return res.status(400).json({ message: "Invalid Email" });
+            return res.status(400).json({ message: "Invalid Email asd" });
         }
         if (password.length < 6) {
             return res.status(400).json({ message: "Password must be atleast 6 characters" });
